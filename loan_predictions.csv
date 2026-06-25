@@ -1,0 +1,16 @@
+Gender,Married,Education,ApplicantIncome,LoanAmount,Credit_History,Loan_Status
+Male,Yes,Not Graduate,5390,500,0.0,Y
+Female,Yes,Not Graduate,6893,550,1.0,Y
+Male,No,Graduate,9933,600,1.0,Y
+Male,No,Not Graduate,9013,450,1.0,N
+Male,No,Not Graduate,4112,480,1.0,Y
+Male,Yes,Graduate,8541,520,0.0,Y
+Male,No,Not Graduate,7735,264,1.0,Y
+Female,Yes,Graduate,6986,298,0.0,Y
+Male,Yes,Not Graduate,8599,239,1.0,Y
+Male,Yes,Graduate,2275,89,1.0,N
+Male,Yes,Not Graduate,9726,262,1.0,Y
+Female,Yes,Not Graduate,4652,257,0.0,N
+Female,No,Graduate,3085,286,1.0,Y
+Male,No,Graduate,5443,131,1.0,Y
+Male,No,Graduate,9055,160,1.0,N

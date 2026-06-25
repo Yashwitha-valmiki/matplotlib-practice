@@ -1,0 +1,5 @@
+crud stands for four basic database operations
+*create-add new data(e.g. create a new customer account)
+* read-retrieve data (e.g viewing order details)
+* update - modify data(e.g. changing a user's account)
+*delete-remove data(eg.., deleting an account)

@@ -1,0 +1,26 @@
+[
+    {
+        "EID":1,
+        "Ename":"Alice",
+        "Edept":"HR",
+        "Esalary":55000
+    },
+    {
+        "EID":2,
+        "Ename":"Bob",
+        "Edept":"IT",
+        "Esalary":72000
+    },
+    {
+        "EID":3,
+        "Ename":"Charlie",
+        "Edept":"Finance",
+        "Esalary":48000
+    },
+    {
+        "EID":4,
+        "Ename":"Diana",
+        "Edept":"IT",
+        "Esalary":85000
+    }
+]
